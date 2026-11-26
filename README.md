@@ -1,60 +1,64 @@
-### Hi there, I'm Yassine👋
+### Hi there, I'm Yassine 👋
 
+## I'm a Solution Engineer & Pentester !!
 
-## I'm a Full Stack Developer, Student in Computer Science!!
+```bash
+ptikek@Mac:~$ whoami
+ptikek # Yassine AHDDAK
+ptikek@Mac:~$ cat focus.txt
+Pentest · Cloud security (Azure / AWS / GCP) · Blue team · CTI · DevSecOps
+```
 
-- 🌱 I’m currently learning JavaScript, React JS, NodeJS
-- 🥅 2021 Goals: Learn, practice by doing more projects, and having a basic knowledge of cybersecurity
-- ⚡ Fun fact: I love ride a bike when I don't know where I am going 🤣
+- 🎯 Currently working on: **MCRTP** bootcamp (PwnedLabs) / **Analyst Core** (BlueCapeSecurity)
+- 🏴 Hobbies: CTFs (Capture The Flag), calisthenics, books
+
+### 📝 My blog — `/home/ptikek`
+
+Write-ups and notes on everything I break, defend and learn:
+
+| Category | Content |
+|---|---|
+| ☁️ **PwnedLabs** | Azure / Entra ID, AWS, GCP, OCI & Kubernetes labs · MCRTP bootcamp · Cyber Ranges |
+| 🛡️ **TCM Security** | PJPT exam review |
+| 🚩 **CreedCTF** | Labs & machines |
+| 🔵 **Blue team** | BlueCapeSecurity Analyst Core · CyberDefenders |
+| 🔎 **OSINT** | Investigations & techniques |
+
+👉 **Read it here:** [BLOG_URL][blog]
+
+### 🏅 Certifications
+
+<p align="left">
+  <img alt="PJPT" height="90px" src="https://raw.githubusercontent.com/Yassine-Ahddak/ptikek-blog/main/.gitbook/assets/PJPT-badge.png" />
+  <img alt="PCNSA" height="90px" src="https://raw.githubusercontent.com/Yassine-Ahddak/ptikek-blog/main/.gitbook/assets/pcnsa_crop.png" />
+  <img alt="SentinelOne Security Administrator" height="90px" src="https://raw.githubusercontent.com/Yassine-Ahddak/ptikek-blog/main/.gitbook/assets/image%20(4).png" />
+  <img alt="SentinelOne Incident Responder" height="90px" src="https://raw.githubusercontent.com/Yassine-Ahddak/ptikek-blog/main/.gitbook/assets/image%20(5).png" />
+  <img alt="SentinelOne Sales Engineer Expert" height="90px" src="https://raw.githubusercontent.com/Yassine-Ahddak/ptikek-blog/main/.gitbook/assets/image%20(6).png" />
+  <img alt="SentinelOne Sales Engineer Professional" height="90px" src="https://raw.githubusercontent.com/Yassine-Ahddak/ptikek-blog/main/.gitbook/assets/image%20(7).png" />
+  <img alt="SentinelOne Sales Professional" height="90px" src="https://raw.githubusercontent.com/Yassine-Ahddak/ptikek-blog/main/.gitbook/assets/image%20(8).png" />
+</p>
+
+- Practical Junior Penetration Tester (**PJPT**) — TCM Security
+- Palo Alto Networks Certified Network Security Administrator (**PCNSA**)
+- SentinelOne: Security Administrator · Incident Responder · Sales Engineer Expert · Sales Engineer Professional · Sales Professional
+
+All my badges on [Credly][credly].
+
+### 🚩 Platforms
+
+[![HackTheBox](https://img.shields.io/badge/HackTheBox-ptikek-9FEF00?style=flat&logo=hackthebox&logoColor=black)][htb]
+[![PwnedLabs](https://img.shields.io/badge/PwnedLabs-@ptikek-1f2937?style=flat)][pwnedlabs]
+[![Creed-CTF](https://img.shields.io/badge/Creed--CTF-ptikek-c0392b?style=flat)][creedctf]
 
 ### Connect with me:
 
-**My website :**  
+[![Blog](https://img.shields.io/badge/Blog-/home/ptikek-000000?style=flat&logo=gitbook&logoColor=white)][blog]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yassine%20Ahddak-0A66C2?style=flat&logo=linkedin&logoColor=white)][linkedin]
+[![Credly](https://img.shields.io/badge/Credly-badges-FF6B00?style=flat&logo=credly&logoColor=white)][credly]
 
-[<img align="left" alt="https://yas93.github.io/Portfolio/" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-
-<br/>
-
-**My LinkedIn account :**
-
-[<img align="left" alt="Yassine | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-<br />
-
-### Languages and Tools:
-
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-
-<!--<img align="left" alt="Sass" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sass/sass.png" />-->
-
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-
-<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-
-<img align="left" alt="PHP" width="26px" src="https://raw.githubusercontent.com/github/explore/ccc16358ac4530c6a69b1b80c7223cd2744dea83/topics/php/php.png" />
-
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
-
-<img align="left" alt="PostgreSQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" />
-
-<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-
-<!--<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />-->
-
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
-
-
-<br />
-
-[website]: https://yas93.github.io/Portfolio/
+[blog]: BLOG_URL
 [linkedin]: https://www.linkedin.com/in/yassine-ahddak/
+[credly]: https://www.credly.com/users/yassine-ahddak/badges
+[htb]: https://profile.hackthebox.com/profile/01a12d01-a667-7207-9ca8-ded69e106722
+[pwnedlabs]: https://app.pwnedlabs.io/@ptikek
+[creedctf]: https://creed-ctf.fr/u/ptikek
