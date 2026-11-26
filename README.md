@@ -22,9 +22,8 @@ Write-ups and notes on everything I break, defend and learn:
 | 🛡️ **TCM Security** | PJPT exam review |
 | 🚩 **CreedCTF** | Labs & machines |
 | 🔵 **Blue team** | BlueCapeSecurity Analyst Core · CyberDefenders |
-| 🔎 **OSINT** | Investigations & techniques |
 
-👉 **Read it here:** [BLOG_URL][blog]
+👉 **Read it here:** [blog](https://ptikek.gitbook.io/ptikek-blog)
 
 ### 🏅 Certifications
 
@@ -56,7 +55,7 @@ All my badges on [Credly][credly].
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yassine%20Ahddak-0A66C2?style=flat&logo=linkedin&logoColor=white)][linkedin]
 [![Credly](https://img.shields.io/badge/Credly-badges-FF6B00?style=flat&logo=credly&logoColor=white)][credly]
 
-[blog]: BLOG_URL
+[blog]: https://ptikek.gitbook.io/ptikek-blog/
 [linkedin]: https://www.linkedin.com/in/yassine-ahddak/
 [credly]: https://www.credly.com/users/yassine-ahddak/badges
 [htb]: https://profile.hackthebox.com/profile/01a12d01-a667-7207-9ca8-ded69e106722
