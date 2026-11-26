@@ -6,7 +6,7 @@
 ptikek@Mac:~$ whoami
 ptikek # Yassine AHDDAK
 ptikek@Mac:~$ cat focus.txt
-Pentest · Cloud security (Azure / AWS / GCP) · Blue team · CTI · DevSecOps
+Pentest · Cloud security (Azure / AWS / GCP) · Blue team
 ```
 
 - 🎯 Currently working on: **MCRTP** bootcamp (PwnedLabs) / **Analyst Core** (BlueCapeSecurity)
